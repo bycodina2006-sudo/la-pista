@@ -2,29 +2,203 @@
 <html lang="ca">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src data:; object-src 'none'; base-uri 'none'; form-action 'none'">
-<meta name="referrer" content="no-referrer">
-<meta name="robots" content="noindex, nofollow, noarchive">
-<title>Demo privada, Studio Codina</title>
-<meta name="description" content="Aquesta web és una proposta privada de Studio Codina.">
-<meta property="og:title" content="Demo privada de Studio Codina">
-<meta property="og:description" content="S'obre només amb l'enllaç complet.">
-<link rel="icon" href="data:,">
-<link rel="stylesheet" href="/la-pista/porta.css">
-<script src="/la-pista/porta.js" defer></script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffffff">
+<title>La Pista, entrenament personal a Girona</title>
+<meta name="description" content="Centre d’entrenament personal a Girona. Exercici adaptat al teu cos, també si et fa mal l’esquena o tornes d’una lesió. Carrer Narcís Blanch, 4.">
+<link rel="canonical" href="https://bycodina2006-sudo.github.io/la-pista/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="La Pista, entrenament personal a Girona">
+<meta property="og:description" content="Exercici adaptat al teu cos, també si et fa mal l’esquena.">
+<meta property="og:url" content="https://bycodina2006-sudo.github.io/la-pista/">
+<meta property="og:image" content="https://bycodina2006-sudo.github.io/la-pista/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23c4161c'/%3E%3Cpath d='M26 42V16h8a8 8 0 0 1 0 16h-8M20 50h24' fill='none' stroke='%23fff' stroke-width='5'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HealthClub","name":"La Pista","description":"Centre d’entrenament personal a Girona.","url":"https://bycodina2006-sudo.github.io/la-pista/","image":"https://bycodina2006-sudo.github.io/la-pista/img/og.jpg","telephone":"+34605032640","address":{"@type":"PostalAddress","streetAddress":"Carrer Narcís Blanch, 4, planta baixa","postalCode":"17002","addressLocality":"Girona","addressCountry":"ES"},"geo":{"@type":"GeoCoordinates","latitude":41.9704099,"longitude":2.8155691},"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"07:00","closes":"21:00"},"sameAs":["https://www.instagram.com/lapistagirona/"]}
+</script>
+<link rel="preload" href="archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="pista.css?v=7">
+<script src="pista.js?v=6" defer></script>
 </head>
 <body>
-<main>
-  <h1>Aquesta demo és privada.</h1>
-  <p>Obre-la amb l’enllaç complet que t’hem enviat, o escriu la clau. <span lang="es">Ábrela con el enlace completo o escribe la clave.</span></p>
-  <form>
-    <label for="clau">Clau</label>
-    <div><input id="clau" name="clau" autocomplete="off" autocapitalize="none" spellcheck="false" required><button>Obre</button></div>
-    <output aria-live="polite"></output>
+<a class="skip" href="#contingut" data-es="Ir al contenido">Vés al contingut</a>
+<aside class="proposal" aria-label="Studio Codina" data-es="Propuesta de Studio Codina. No es la web oficial.">Proposta de Studio Codina. No és la web oficial.</aside>
+
+<header class="top">
+  <a class="brand" href="#contingut" aria-label="La Pista"><span>L</span><span>A</span> <span>P</span><span>I</span><span>S</span><span>T</span><span>A</span></a>
+  <nav aria-label="Seccions">
+    <a href="#volta" data-es="Cómo entrenamos">Com entrenem</a>
+    <a href="#carrils" data-es="Tu calle">El teu carril</a>
+    <a href="#equip" data-es="Equipo">Equip</a>
+    <a href="#on" data-es="Dónde estamos">On som</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Idioma">
+    <button type="button" data-lang="ca" aria-pressed="true">CA</button>
+    <button type="button" data-lang="es" aria-pressed="false">ES</button>
+  </div>
+</header>
+
+<main id="contingut">
+
+<section class="hero" id="hero">
+  <svg class="track ground" aria-hidden="true" focusable="false"></svg>
+  <svg class="track words" aria-hidden="true" focusable="false"></svg>
+  <div class="objs" id="objs" aria-hidden="true">
+    <img class="echo" alt="" src="img/roller.webp?v=6"><img class="echo" alt="" src="img/roller.webp?v=6">
+    <img class="obj" alt="" src="img/roller.webp?v=6" width="1120" height="1120" fetchpriority="high" draggable="false">
+    <img class="obj" alt="" src="img/band.webp?v=6" width="1120" height="1120" draggable="false">
+    <img class="obj" alt="" src="img/kettlebell.webp?v=6" width="1120" height="1120" draggable="false">
+    <img class="obj" alt="" src="img/dumbbell.webp?v=6" width="1120" height="1120" draggable="false">
+    <img class="obj" alt="" src="img/plate.webp?v=6" width="1120" height="1120" draggable="false">
+  </div>
+  <div class="claim">
+    <h1 data-es="Vuelve a la pista.">Torna a la pista.</h1>
+    <p data-es="Entrenamiento personal en Girona, adaptado a tu cuerpo.">Entrenament personal a Girona, adaptat al teu cos.</p>
+  </div>
+  <div class="goal" role="group" aria-labelledby="g-name">
+    <div aria-live="polite"><h2 id="g-name">Em fa mal l’esquena</h2>
+    <p id="g-text">Treballem perquè l’esquena tingui més suport i menys por de moure’s.</p></div>
+    <div class="cta">
+      <a class="btn" id="g-go" href="#carrils" data-es="Es mi caso">És el meu cas</a>
+      <button class="rnd" type="button" id="prev" aria-label="Anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button class="rnd" type="button" id="next" aria-label="Següent"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+  </div>
+</section>
+
+<section class="lap" id="volta" aria-labelledby="t-volta">
+  <div class="lap-in">
+    <h2 id="t-volta" data-es="Una vuelta con nosotros.">Una volta amb nosaltres.</h2>
+    <div class="oval">
+      <svg aria-hidden="true" focusable="false"></svg>
+      <div class="oval-in">
+        <p class="metres" aria-hidden="true"><span id="metres">0</span> m</p>
+        <ol id="stages">
+          <li class="on"><h3 data-es="Nos escribes.">Ens escrius.</h3><p data-es="Un mensaje corto es suficiente. Puedes prepararlo aquí abajo en medio minuto.">Amb un missatge curt n’hi ha prou. El pots preparar aquí sota en mig minut.</p></li>
+          <li><h3 data-es="Hablamos de ti.">Parlem de tu.</h3><p data-es="Qué te duele, qué has probado ya y cuánto tiempo tienes de verdad.">Què et fa mal, què has provat fins ara i quant temps tens de debò.</p></li>
+          <li><h3 data-es="Hacemos tu plan.">Fem el teu pla.</h3><p data-es="Ejercicios adaptados a tu cuerpo y a tus lesiones, no una tabla para todos.">Exercicis adaptats al teu cos i a les teves lesions, no una taula per a tothom.</p></li>
+          <li><h3 data-es="Entrenas con alguien al lado.">Entrenes amb algú al costat.</h3><p data-es="Mira cómo haces cada ejercicio y te corrige en el momento.">Mira com fas cada exercici i et corregeix al moment.</p></li>
+          <li><h3 data-es="Ya sabes cuidarte.">Ja saps cuidar-te.</h3><p data-es="Entiendes qué haces y por qué, y puedes seguir dando vueltas.">Entens què fas i per què, i pots continuar fent voltes.</p></li>
+        </ol>
+        <button class="btn" type="button" id="run" data-es="Corre 100 metros">Corre 100 metres</button>
+        <a class="btn" id="done" href="#carrils" hidden data-es="Elige tu calle">Tria el teu carril</a>
+      </div>
+      <div class="runner" id="runner" role="slider" tabindex="0" aria-label="Volta a la pista" aria-valuemin="0" aria-valuemax="400" aria-valuenow="0"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M26 42V16h8a8 8 0 0 1 0 16h-8M20 50h24"/></svg></div>
+    </div>
+    <p class="hint" data-es="Arrastra el corredor o toca cualquier punto de la pista.">Arrossega el corredor o toca qualsevol punt de la pista.</p>
+  </div>
+</section>
+
+<section class="plan" id="carrils" aria-labelledby="t-carrils">
+  <div class="plan-head">
+    <h2 id="t-carrils" data-es="Elige tu calle.">Tria el teu carril.</h2>
+    <p data-es="Cuatro respuestas y el mensaje se escribe solo.">Quatre respostes i el missatge s’escriu sol.</p>
+  </div>
+  <form id="plan" autocomplete="off">
+    <fieldset class="lane"><legend data-es="¿Qué te trae aquí?">Què et porta aquí?</legend>
+      <div class="opts">
+        <label><input type="radio" name="goal" value="esquena"><span data-es="Me duele la espalda">Em fa mal l’esquena</span></label>
+        <label><input type="radio" name="goal" value="lesio"><span data-es="Vuelvo de una lesión">Torno d’una lesió</span></label>
+        <label><input type="radio" name="goal" value="forca"><span data-es="Quiero ganar fuerza">Vull guanyar força</span></label>
+        <label><input type="radio" name="goal" value="zero"><span data-es="Hace tiempo que no me muevo">Fa temps que no em moc</span></label>
+        <label><input type="radio" name="goal" value="meno"><span data-es="Estoy en la menopausia">Passo la menopausa</span></label>
+      </div>
+      <div class="detail" id="detail" aria-live="polite" hidden><ul></ul><p></p></div>
+    </fieldset>
+    <fieldset class="lane"><legend data-es="¿Desde dónde sales?">D’on surts?</legend>
+      <div class="opts">
+        <label><input type="radio" name="level" value="0"><span data-es="No he entrenado nunca">No he entrenat mai</span></label>
+        <label><input type="radio" name="level" value="1"><span data-es="Lo dejé hace tiempo">Ho vaig deixar fa temps</span></label>
+        <label><input type="radio" name="level" value="2"><span data-es="Ya entreno">Ja entreno</span></label>
+      </div>
+    </fieldset>
+    <fieldset class="lane"><legend data-es="¿Cuántos días por semana?">Quants dies per setmana?</legend>
+      <div class="opts">
+        <label><input type="radio" name="days" value="1"><span data-es="Uno">Un</span></label>
+        <label><input type="radio" name="days" value="2"><span data-es="Dos">Dos</span></label>
+        <label><input type="radio" name="days" value="3"><span data-es="Tres o más">Tres o més</span></label>
+        <label><input type="radio" name="days" value="x"><span data-es="No lo sé">No ho sé</span></label>
+      </div>
+    </fieldset>
+    <fieldset class="lane"><legend data-es="¿Cuándo te va bien?">Quan et va bé?</legend>
+      <div class="opts">
+        <label><input type="radio" name="when" value="m"><span data-es="Mañana, de 7 a 12">Matí, de 7 a 12</span></label>
+        <label><input type="radio" name="when" value="d"><span data-es="Mediodía, de 12 a 16">Migdia, de 12 a 16</span></label>
+        <label><input type="radio" name="when" value="t"><span data-es="Tarde, de 16 a 21">Tarda, de 16 a 21</span></label>
+      </div>
+    </fieldset>
   </form>
-  <noscript>Cal activar JavaScript per obrir-la.</noscript>
-  <footer>© Studio Codina. No es pot copiar ni reutilitzar sense permís.</footer>
+  <div class="finish">
+    <img id="pick" src="img/roller.webp?v=6" alt="" width="1120" height="1120" loading="lazy">
+    <div>
+      <p class="count" id="count" aria-live="polite"></p>
+      <p class="msg" id="msg"></p>
+      <a class="btn" id="wa" href="https://wa.me/34605032640" target="_blank" rel="noopener" data-es="Abrir en WhatsApp">Obre-ho a WhatsApp</a>
+      <p class="small" data-es="La web no guarda nada. Solo se envía si tú pulsas enviar.">La web no guarda res. Només s’envia si tu prems enviar.</p>
+    </div>
+  </div>
+</section>
+
+<section class="team" id="equip" aria-labelledby="t-equip">
+  <h2 id="t-equip" data-es="Con quién entrenas.">Amb qui entrenes.</h2>
+  <ul class="names"><li>Juanjo</li><li>Marc</li><li>Laia</li></ul>
+  <div class="say">
+    <p class="rate"><b>4,9</b> <span data-es="sobre 5 en Google, con 332 reseñas">sobre 5 a Google, amb 332 ressenyes</span></p>
+    <div>
+      <blockquote lang="ca">«Valoro la qualitat humana de l’equip»</blockquote>
+      <p data-es="Mireia, en una reseña de Google">Mireia, en una ressenya de Google</p>
+      <a href="https://maps.google.com/?cid=2909121650308002576" target="_blank" rel="noopener" data-es="Lee las reseñas">Llegeix les ressenyes</a>
+    </div>
+  </div>
+  <div class="themes">
+    <h3 data-es="De qué hablan más.">De què parlen més.</h3>
+    <ul>
+      <li data-es="Vinieron con dolor de espalda o ciática y han aprendido a controlarlo.">Van venir amb mal d’esquena o ciàtica i han après a controlar-ho.</li>
+      <li data-es="Les adaptan los ejercicios a la lesión, sin quitarles intensidad.">Els adapten els exercicis a la lesió, sense treure’ls intensitat.</li>
+      <li data-es="Siempre hay alguien que mira, explica y tiene paciencia.">Sempre hi ha algú que mira, explica i té paciència.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="online" aria-labelledby="t-online">
+  <div><h2 id="t-online" data-es="¿Estás lejos de Girona?">Ets lluny de Girona?</h2>
+  <p data-es="Vivir sin dolor es el programa en línea de Juanjo para el dolor de espalda: ejercicios en vídeo y seguimiento a distancia.">Vivir sin dolor és el programa en línia de Juanjo per al mal d’esquena: exercicis en vídeo i seguiment a distància.</p>
+  <a class="btn ghost" id="prog" href="programa.html" data-es="Mira el programa">Mira el programa</a></div>
+  <img src="img/band.webp?v=6" alt="" width="1120" height="1120" loading="lazy">
+</section>
+
+<section class="where" id="on" aria-labelledby="t-on">
+  <div>
+    <h2 id="t-on" data-es="De siete a nueve.">De set a nou.</h2>
+    <p class="state" id="state"></p>
+    <div class="week" id="week" aria-hidden="true"></div>
+    <p class="hours" data-es="De lunes a viernes, de 7:00 a 21:00. Sábado y domingo, cerrado.">De dilluns a divendres, de 7:00 a 21:00. Dissabte i diumenge, tancat.</p>
+  </div>
+  <address>
+    <p class="addr">Carrer Narcís Blanch, 4<br><span data-es="Planta baja, 17002 Girona">Planta baixa, 17002 Girona</span></p>
+    <p class="perks" data-es="Duchas, taquillas y baño adaptado.">Dutxes, armariets i lavabo adaptat.</p>
+    <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=41.9704099,2.8155691" target="_blank" rel="noopener" data-es="Cómo llegar">Com arribar-hi</a>
+    <a class="btn ghost" href="tel:+34605032640">605 03 26 40</a>
+    <a class="plain" href="https://www.instagram.com/lapistagirona/" target="_blank" rel="noopener">Instagram @lapistagirona</a>
+  </address>
+</section>
+
 </main>
+
+<footer>
+  <p class="bye" data-es="Nos vemos en la pista.">Ens veiem a la pista.</p>
+  <p class="legal"><span data-es="El ejercicio no sustituye a tu médico. Si tienes un diagnóstico, cuéntanoslo.">L’exercici no substitueix el teu metge. Si tens un diagnòstic, explica'ns-el.</span>
+    <a href="legal.html" data-es="Aviso legal, privacidad y cookies">Avís legal, privacitat i galetes</a>
+    <span data-es="Propuesta de web de Studio Codina">Proposta de web de Studio Codina</span></p>
+</footer>
+
+<nav class="dock" id="dock" aria-label="Contacte">
+  <a href="tel:+34605032640" data-es="Llama">Truca</a>
+  <a href="#carrils" data-es="Elige tu calle">Tria el teu carril</a>
+</nav>
 </body>
 </html>

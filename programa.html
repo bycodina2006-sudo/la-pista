@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffffff">
+<title>Vivir sin dolor, el programa en línia de La Pista</title>
+<meta name="description" content="Programa en línia de Juanjo, de La Pista, per al mal d’esquena: 30 minuts al dia des de casa, amb un pla fet per a tu i seguiment a distància.">
+<link rel="canonical" href="https://bycodina2006-sudo.github.io/la-pista/programa.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Vivir sin dolor, el programa en línia de La Pista">
+<meta property="og:description" content="Força i mobilitat per a l’esquena, 30 minuts al dia des de casa.">
+<meta property="og:url" content="https://bycodina2006-sudo.github.io/la-pista/programa.html">
+<meta property="og:image" content="https://bycodina2006-sudo.github.io/la-pista/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23c4161c'/%3E%3Cpath d='M26 42V16h8a8 8 0 0 1 0 16h-8M20 50h24' fill='none' stroke='%23fff' stroke-width='5'/%3E%3C/svg%3E">
+<link rel="preload" href="archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="pista.css?v=7">
+<script src="programa.js?v=6" defer></script>
+</head>
+<body class="prog">
+<a class="skip" href="#contingut" data-es="Ir al contenido">Vés al contingut</a>
+<aside class="proposal" aria-label="Studio Codina" data-es="Propuesta de Studio Codina. No es la web oficial.">Proposta de Studio Codina. No és la web oficial.</aside>
+
+<header class="top">
+  <a class="brand" href="./" aria-label="La Pista"><span>L</span><span>A</span> <span>P</span><span>I</span><span>S</span><span>T</span><span>A</span></a>
+  <nav aria-label="Seccions">
+    <a href="#qui" data-es="Para quién es">Per a qui és</a>
+    <a href="#temps" data-es="Media hora al día">Mitja hora al dia</a>
+    <a href="#juanjo">Juanjo</a>
+    <a href="./" data-es="El centro de Girona">El centre de Girona</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Idioma">
+    <button type="button" data-lang="ca" aria-pressed="true">CA</button>
+    <button type="button" data-lang="es" aria-pressed="false">ES</button>
+  </div>
+</header>
+
+<main id="contingut">
+
+<section class="far">
+  <div class="far-in">
+    <h1 data-es="La pista, en tu casa.">La pista, a casa teva.</h1>
+    <div>
+      <p data-es="Vivir sin dolor es el programa en línea de Juanjo para el dolor de espalda. Fuerza y movilidad, sin desplazarte y sin material específico.">Vivir sin dolor és el programa en línia de Juanjo per al mal d’esquena. Força i mobilitat, sense desplaçar-te i sense material específic.</p>
+      <a class="btn" href="https://cal.com/vivirsindolor/consultoria" target="_blank" rel="noopener" data-es="Reserva una consulta">Reserva una consulta</a>
+    </div>
+  </div>
+  <div class="belt" aria-hidden="true"><p></p><p></p><p></p><p></p></div>
+  <img src="img/band.webp?v=6" alt="" width="1120" height="1120" fetchpriority="high">
+</section>
+
+<section class="who" id="qui" aria-labelledby="t-qui">
+  <h2 id="t-qui" data-es="Es para ti si&nbsp;…">És per a tu si&nbsp;…</h2>
+  <ul>
+    <li data-es="Te duele el cuello, la espalda o las lumbares.">Et fa mal el coll, l’esquena o les lumbars.</li>
+    <li data-es="Pasas muchas horas en la silla o con estrés, y la espalda lo nota.">Passes moltes hores a la cadira o amb estrès, i l’esquena ho nota.</li>
+    <li data-es="Ha llegado la menopausia y tu cuerpo está cambiando.">Ha arribat la menopausa i el teu cos està canviant.</li>
+    <li data-es="Ya has probado estiramientos, yoga o vídeos de internet y necesitas un plan hecho para ti.">Ja has provat estiraments, ioga o vídeos d’internet i necessites un pla fet per a tu.</li>
+    <li data-es="Vives lejos de Girona o no tienes tiempo de ir a un centro.">Vius lluny de Girona o no tens temps d’anar a un centre.</li>
+  </ul>
+</section>
+
+<section class="half" id="temps" aria-labelledby="t-temps">
+  <h2 id="t-temps" data-es="Media hora al día.">Mitja hora al dia.</h2>
+  <p class="lead" data-es="Esto es lo que ocupa en tu día. Muévela a la hora que te vaya bien.">Això és el que ocupa del teu dia. Mou-la a l’hora que et vagi bé.</p>
+  <div class="day">
+    <i id="slot"></i>
+    <input type="range" id="hour" min="0" max="1410" step="30" value="1170" aria-label="Hora d’entrenar">
+  </div>
+  <div class="clock" aria-hidden="true"><span>0</span><span>6</span><span>12</span><span>18</span><span>24</span></div>
+  <div class="send">
+    <p class="metres" id="time" aria-hidden="true">19:30</p>
+    <div>
+      <p class="msg" id="msg"></p>
+      <a class="btn" id="wa" href="https://wa.me/34605032640" target="_blank" rel="noopener" data-es="Abrir en WhatsApp">Obre-ho a WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section class="work" aria-labelledby="t-work">
+  <h2 id="t-work" data-es="Qué trabajas.">Què hi treballes.</h2>
+  <dl>
+    <div><dt data-es="De dónde viene">D’on ve</dt><dd data-es="Primero buscamos qué hay detrás del dolor, no solo dónde lo notas.">Primer busquem què hi ha darrere del dolor, no només on el notes.</dd></div>
+    <div><dt data-es="Fuerza y movilidad">Força i mobilitat</dt><dd data-es="Ejercicios del core en vídeo, adaptados a lo que puedes hacer ahora.">Exercicis del core en vídeo, adaptats al que pots fer ara.</dd></div>
+    <div><dt data-es="El día a día">El dia a dia</dt><dd data-es="Cómo levantarte de la cama, sentarte ante el ordenador o fregar los platos.">Com llevar-te del llit, seure davant l’ordinador o rentar els plats.</dd></div>
+    <div><dt data-es="Respiración">Respiració</dt><dd data-es="Respirar con el diafragma para bajar el estrés y la tensión.">Respirar amb el diafragma per abaixar l’estrès i la tensió.</dd></div>
+    <div><dt data-es="Tu semana">La teva setmana</dt><dd data-es="Un plan escrito para cada día. No tienes que pensar qué toca.">Un pla escrit per a cada dia. No has de pensar què toca.</dd></div>
+    <div><dt data-es="Seguimiento">Seguiment</dt><dd data-es="Juanjo mira cómo haces los ejercicios y te los corrige a distancia.">Juanjo mira com fas els exercicis i te’ls corregeix a distància.</dd></div>
+  </dl>
+</section>
+
+<section class="story" id="juanjo" aria-labelledby="t-juanjo">
+  <h2 id="t-juanjo">Juanjo</h2>
+  <div>
+    <p class="msg" data-es="En 2014, levantando pesas, se hizo una hernia en las lumbares. Sabe qué es vivir con dolor de espalda.">El 2014, aixecant peses, es va fer una hèrnia a les lumbars. Sap què és viure amb mal d’esquena.</p>
+    <p data-es="Es de Menorca y graduado en Ciencias del Deporte y la Salud. Se recuperó entrenando con un buen profesional al lado, y desde entonces se dedica a acompañar a personas con dolor de espalda. En La Pista, en Girona, y en línea con quien vive lejos.">És de Menorca i graduat en Ciències de l’Esport i la Salut. Es va recuperar entrenant amb un bon professional al costat, i des de llavors es dedica a acompanyar persones amb mal d’esquena. A La Pista, a Girona, i en línia amb qui viu lluny.</p>
+    <blockquote lang="es">«Los puedo hacer desde casa, con solo dedicarle unos minutos al día»</blockquote>
+    <p data-es="Mónica, desde Málaga, en una reseña de Google">Mónica, des de Màlaga, en una ressenya de Google</p>
+  </div>
+</section>
+
+<section class="start" aria-labelledby="t-start">
+  <h2 id="t-start" data-es="Empieza hablando.">Comença parlant.</h2>
+  <p data-es="En la consulta explicas qué te pasa y Juanjo te dice si el programa te puede ayudar y cómo funciona.">A la consulta expliques què et passa i Juanjo et diu si el programa et pot ajudar i com funciona.</p>
+  <a class="btn" href="https://cal.com/vivirsindolor/consultoria" target="_blank" rel="noopener" data-es="Reserva una consulta">Reserva una consulta</a>
+  <a class="btn ghost" href="./#on" data-es="Prefiero ir al centro">Prefereixo venir al centre</a>
+</section>
+
+</main>
+
+<footer>
+  <p class="bye" data-es="Nos vemos en la pista.">Ens veiem a la pista.</p>
+  <p class="legal"><span data-es="El ejercicio no sustituye a tu médico. Si tienes un diagnóstico, cuéntanoslo.">L’exercici no substitueix el teu metge. Si tens un diagnòstic, explica'ns-el.</span>
+    <a href="legal.html" data-es="Aviso legal, privacidad y cookies">Avís legal, privacitat i galetes</a>
+    <span data-es="Propuesta de web de Studio Codina">Proposta de web de Studio Codina</span></p>
+</footer>
+</body>
+</html>
